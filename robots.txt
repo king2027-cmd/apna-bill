@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://king2027-cmd.github.io/apna-bill/sitemap.xml
