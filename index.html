@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apna Bill - No Ads</title>
+  <meta name="description" content="Apna Bill - No Ads" />
+  <meta property="og:title" content="Apna Bill - No Ads" />
+  <meta property="og:description" content="Apna Bill - No Ads" />
+  <meta property="og:image" content="https://king2027-cmd.github.io/apna-bill/icon.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+    :root {
+      --bg1: #0c3b2e;
+      --bg2: #0f294a;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --green: #15803d;
+      --green-dark: #14532d;
+      --gold: #facc15;
+      --border: #d8e6de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(145deg, var(--bg1) 0%, var(--bg2) 100%);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border-radius: 22px;
+      padding: 28px 22px 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .tricolor {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #ff9933 0%, #ff9933 33.3%, #ffffff 33.3%, #ffffff 66.6%, #138808 66.6%, #138808 100%);
+    }
+    .logo {
+      width: 112px;
+      height: 112px;
+      border-radius: 24px;
+      object-fit: contain;
+      margin: 4px auto 12px;
+      display: block;
+      filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.18));
+    }
+    h1 {
+      margin: 0;
+      font-size: 30px;
+      font-weight: 900;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+    }
+    .badges {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin: 10px 0 18px;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #14532d;
+      border: 1px solid #86efac;
+    }
+    .badge-gold {
+      background: #fef9c3;
+      color: #713f12;
+      border-color: #fde047;
+    }
+    .dl-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #16a34a 0%, #14532d 100%);
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(21, 128, 61, 0.35);
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .dl-btn:active { transform: scale(0.98); opacity: 0.94; }
+    .meta {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .steps {
+      margin-top: 20px;
+      text-align: left;
+      background: #f6faf7;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 15px;
+    }
+    .steps h2 {
+      margin: 0 0 8px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #374151;
+    }
+    .farmer {
+      margin-top: 16px;
+      padding: 11px 12px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%);
+      border: 1px solid #86efac;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-align: left;
+    }
+    .farmer strong { display: block; font-size: 13.5px; color: #14532d; }
+    .farmer span { font-size: 11.5px; color: #4b5563; font-weight: 600; }
+    .footer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #6b7280;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .footer a { color: #15803d; font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="tricolor"></div>
+    <img src="./icon.png" alt="Apna Bill" class="logo" />
+    <h1>Apna Bill</h1>
+    <div class="badges">
+      <span class="badge badge-gold">No Ads</span>
+      <span class="badge">Made in India</span>
+    </div>
+
+    <a href="./ApnaBill_v13.apk" download="ApnaBill_v13.apk" class="dl-btn">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      <span>Download APK</span>
+    </a>
+    <div class="meta">Version 3.3.0 &bull; Android 14+ &bull; 341 KB &bull; Direct Download</div>
+
+    <section class="steps">
+      <h2>How to Install (Chrome)</h2>
+      <ol>
+        <li>Tap <strong>Download APK</strong> above to download <code>ApnaBill_v13.apk</code>.</li>
+        <li>Open the downloaded file and allow <strong>Install unknown apps</strong> for Chrome (one-time).</li>
+        <li>If Play Protect shows a scan prompt, tap <strong>Scan app</strong> &rarr; <strong>Install anyway</strong>.</li>
+      </ol>
+    </section>
+
+    <div class="farmer">
+      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink:0;">
+        <circle cx="32" cy="32" r="30" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+        <path d="M18 28 C18 18, 46 18, 46 28 Z" fill="#ea580c"/>
+        <circle cx="32" cy="31" r="8.5" fill="#d97706"/>
+        <path d="M24 34 Q32 42 40 34" fill="#1e293b"/>
+        <path d="M19 52 C20 42, 44 42, 45 52 Z" fill="#166534"/>
+        <path d="M47 16 L47 46 M47 22 L53 18 M47 27 L54 23 M47 32 L53 29" stroke="#ca8a04" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <strong>No Farmer, No Food</strong>
+        <span>Jai Jawan &bull; Jai Kisan</span>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="mailto:aharyana1@gmail.com">aharyana1@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
