@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Apna Bill</title>
+  <style>
+    :root { --primary: #14532d; --accent: #16a34a; --bg: #f6faf7; --card: #ffffff; --text: #1f2937; --muted: #4b5563; --border: #d1e7d9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 780px; margin: 28px auto; padding: 0 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px 26px; box-shadow: 0 4px 18px rgba(20,83,45,0.06); }
+    h1 { color: var(--primary); margin: 0 0 6px; font-size: 26px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .badge { background: #dcfce7; color: var(--primary); font-weight: 700; font-size: 12.5px; padding: 5px 11px; border-radius: 999px; border: 1px solid #bbf7d0; }
+    h2 { color: var(--primary); font-size: 17px; margin: 22px 0 8px; border-bottom: 1px solid #e5f3ea; padding-bottom: 4px; }
+    ul { margin: 6px 0 12px 18px; padding: 0; }
+    li { margin-bottom: 6px; }
+    .contact { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 14px 16px; margin-top: 14px; }
+    a { color: #15803d; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy — Apna Bill</h1>
+      <div class="meta">Effective Date: December 29, 2026 &nbsp;•&nbsp; App Version: 3.3.0 (Android 14+) &nbsp;•&nbsp; Package: <code>in.billmaker.gstapp</code></div>
+      <div class="badge-row">
+        <span class="badge">100% Offline App</span>
+        <span class="badge">Zero Internet Access</span>
+        <span class="badge">No Ads / No Trackers</span>
+        <span class="badge">Zero Android Permissions</span>
+        <span class="badge">No Data Collected</span>
+      </div>
+
+      <p><strong>Apna Bill</strong> is built as a completely private, offline billing and GST invoice generator for shopkeepers and small businesses in India. Your privacy is guaranteed by design because the app does <strong>not</strong> request internet permission and has <strong>no</strong> backend servers.</p>
+
+      <h2>1. Information We Collect</h2>
+      <p><strong>We collect zero personal or business information.</strong> The app does not contain analytics SDKs, advertising SDKs, crash reporters, account registration systems, or cloud tracking of any kind.</p>
+
+      <h2>2. Where Your Data Is Stored</h2>
+      <ul>
+        <li>All shop details (name, logo, address, phone, GSTIN, UPI ID), invoices, item catalog, and language/format preferences are stored <strong>locally only inside your device's private app storage</strong> (<code>localStorage</code> within the Android WebView).</li>
+        <li>Android cloud auto-backup is explicitly disabled (<code>android:allowBackup="false"</code>), ensuring your shop data is never silently backed up or leaked when sharing the APK file with another shopkeeper.</li>
+        <li>When anyone installs the APK on a new device, the app starts completely fresh with zero pre-filled shop or customer data.</li>
+      </ul>
+
+      <h2>3. Permissions Used</h2>
+      <p><strong>Apna Bill requests zero runtime or manifest permissions.</strong> It does <strong>not</strong> request <code>INTERNET</code>, Contacts, Camera, Location, Microphone, or broad Storage permissions.</p>
+      <ul>
+        <li><strong>PDF &amp; Backup Saving:</strong> Uses Android's scoped <code>MediaStore.Downloads</code> API to save generated files into <code>Downloads/ApnaBill/</code>.</li>
+        <li><strong>File Import (Logo / Recovery):</strong> Uses the system file picker (<code>ACTION_GET_CONTENT</code>) so you explicitly select only the file you want to load.</li>
+        <li><strong>WhatsApp / Print Sharing:</strong> Uses a temporary read-only <code>content://</code> URI via <code>PdfFileProvider</code> only when you tap Share. Sharing the app link/message shares only app info — never your invoices or customer data.</li>
+      </ul>
+
+      <h2>4. Offline Encrypted Recovery Vault</h2>
+      <p>Apna Bill offers an optional offline Recovery Vault that lets you link a backup file to your Email ID or Mobile Number plus a secret 4–8 digit PIN. Encryption (SHA-256 derived key + XOR stream + integrity MAC) happens 100% locally on your device. Neither your Email/Phone, PIN, nor data is ever transmitted to any server. You choose where to store the encrypted <code>.apnabill</code> file (for example, your own Google Drive or Email draft) for future recovery.</p>
+
+      <h2>5. Advertisements &amp; Third-Party Services</h2>
+      <p>Apna Bill contains <strong>no advertisements</strong>, no in-app purchases, and no third-party data processors.</p>
+
+      <h2>6. Deleting Your Data</h2>
+      <p>You can permanently delete all local shop details and invoices at any time inside the app via <strong>Settings &rarr; Reset All Data</strong>, or by clearing app storage / uninstalling the app from Android Settings.</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>Because Apna Bill does not collect, transmit, or share any personal data from any user, it does not knowingly collect data from children under 13.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>If future versions of Apna Bill add optional online services, this privacy policy will be updated clearly before those features are enabled.</p>
+
+      <h2>9. Contact Us</h2>
+      <div class="contact">
+        <strong>Apna Bill Support</strong><br />
+        Address: Hisar, Haryana, Pin Code: 125038, India<br />
+        Email: <a href="mailto:aharyana1@gmail.com">aharyana1@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
